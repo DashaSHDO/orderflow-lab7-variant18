@@ -1,0 +1,2 @@
+EF Core InMemory provider probe: saved two Shipment entities with duplicate OrderId=18; InMemory accepted the data.
+This demonstrates that the provider does not enforce the SQLite unique index configured on Shipment.OrderId. The production integration suite continues to use SQLite.

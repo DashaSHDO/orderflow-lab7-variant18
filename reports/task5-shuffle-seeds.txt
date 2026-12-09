@@ -1,0 +1,35 @@
+Experiment 2: integration tests are shuffled with fixed seeds; per-test cleanup remains on.
+Seed 1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+Seed 2
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+Seed 3
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+Failed seeds: 0 / 3

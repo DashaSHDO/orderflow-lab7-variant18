@@ -4,6 +4,8 @@ using Microsoft.EntityFrameworkCore;
 using OrderFlow.Application;
 using OrderFlow.Domain;
 using OrderFlow.Infrastructure;
+using Xunit.Abstractions;
+using Xunit.Sdk;
 
 namespace OrderFlow.Integration.Tests;
 
@@ -11,6 +13,7 @@ namespace OrderFlow.Integration.Tests;
 public sealed class DatabaseCollection;
 
 [Collection("Database")]
+[TestCaseOrderer("OrderFlow.Integration.Tests.ShuffleOrderer", "OrderFlow.Integration.Tests")]
 public sealed class IntegrationTests
 {
     private static readonly string DatabasePath = Path.Combine(Path.GetTempPath(), "orderflow-lab7-integration.db");
@@ -28,7 +31,8 @@ public sealed class IntegrationTests
         using var db = Context();
         db.Database.EnsureCreated();
         SeedData.EnsureSeeded(db, Pricing, Variant.InvoiceRounding);
-        db.Database.ExecuteSqlRaw("DELETE FROM Shipments; DELETE FROM OrderLines; DELETE FROM Invoices; DELETE FROM Orders;");
+        if (!string.Equals(Environment.GetEnvironmentVariable("ORDERFLOW_SKIP_CLEAN"), "1", StringComparison.Ordinal))
+            db.Database.ExecuteSqlRaw("DELETE FROM Shipments; DELETE FROM OrderLines; DELETE FROM Invoices; DELETE FROM Orders;");
     }
 
     private OrderFlowDbContext Context() => new(options);
@@ -150,4 +154,14 @@ public sealed class IntegrationTests
         { Messages.Add([to, subject, body]); return Task.CompletedTask; }
     }
     private sealed class FixedClock(DateTime now) : IClock { public DateTime UtcNow { get; } = now; }
+}
+
+public sealed class ShuffleOrderer : ITestCaseOrderer
+{
+    public IEnumerable<TTestCase> OrderTestCases<TTestCase>(IEnumerable<TTestCase> testCases) where TTestCase : ITestCase
+    {
+        int seed = int.TryParse(Environment.GetEnvironmentVariable("ORDERFLOW_SHUFFLE_SEED"), out var parsed) ? parsed : 18;
+        var random = new Random(seed);
+        return testCases.OrderBy(_ => random.Next()).ToArray();
+    }
 }

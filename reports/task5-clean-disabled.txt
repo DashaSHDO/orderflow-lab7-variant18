@@ -1,0 +1,52 @@
+Experiment 3: disable integration-test table cleanup.
+Expected: contamination may make queue assertions fail.
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:02.19]     OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings [FAIL]
+  Failed OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings [538 ms]
+  Error Message:
+   Expected (db.Shipments.CountAsync()) to be 1, but found 2.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertionsBase`3.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings() in D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\IntegrationTests.cs:line 113
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     3, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+Run 1 exit code: 1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.19]     OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings [FAIL]
+  Failed OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings [157 ms]
+  Error Message:
+   Expected (db.Shipments.CountAsync()) to be 1, but found 4.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertionsBase`3.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Integration.Tests.IntegrationTests.Concurrent_dispatches_leave_one_shipment_and_two_carrier_bookings() in D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\IntegrationTests.cs:line 113
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     3, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+Run 2 exit code: 1

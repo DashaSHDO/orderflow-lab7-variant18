@@ -1,0 +1,58 @@
+Same two 5-round seeding classes with [Collection("Database")] restored; 10 runs.
+Run 1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 977 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 2
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 994 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 3
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 963 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 4
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 966 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 5
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 975 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 6
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 967 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 7
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 962 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 8
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 979 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 9
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 982 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Run 10
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 964 ms - OrderFlow.Integration.Tests.dll (net10.0)
+Failures: 0 / 10

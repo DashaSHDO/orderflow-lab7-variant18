@@ -1,0 +1,40 @@
+using FluentAssertions;
+using Microsoft.EntityFrameworkCore;
+using OrderFlow.Application;
+using OrderFlow.Domain;
+using OrderFlow.Infrastructure;
+
+namespace OrderFlow.Integration.Tests;
+
+internal static class ParallelismProbe
+{
+    private static readonly string PathName = Path.Combine(Path.GetTempPath(), "orderflow-lab7-parallel-probe.db");
+    private static DbContextOptions<OrderFlowDbContext> Options => new DbContextOptionsBuilder<OrderFlowDbContext>()
+        .UseSqlite($"Data Source={PathName}").Options;
+
+    public static async Task Run(string prefix)
+    {
+        for (var round = 0; round < 5; round++)
+        {
+            using (var db = new OrderFlowDbContext(Options))
+            {
+                db.Database.ExecuteSqlRaw("DELETE FROM Shipments; DELETE FROM OrderLines; DELETE FROM Invoices; DELETE FROM Orders;");
+                var customer = await db.Customers.SingleAsync(c => c.Id == 2);
+                for (var i = 0; i < 40; i++)
+                    db.Orders.Add(new Order { Number = $"{prefix}-{round}-{i}-{Guid.NewGuid():N}", Customer = customer,
+                        CustomerId = customer.Id, Status = OrderStatus.Paid, CreatedAtUtc = DateTime.UtcNow.AddDays(-1),
+                        PaidAtUtc = DateTime.UtcNow });
+                await db.SaveChangesAsync();
+            }
+            using var read = new OrderFlowDbContext(Options);
+            var queue = await new EfStore(read, new PricingRules(), new VariantOptions { Number = 18 })
+                .OrdersAwaitingDispatchAsync();
+            queue.Should().HaveCount(40, "each isolated class expects only the 40 rows it just arranged");
+        }
+    }
+}
+
+[Collection("Database")]
+public sealed class SeedRaceA { [Fact] public Task Run() => ParallelismProbe.Run("A"); }
+[Collection("Database")]
+public sealed class SeedRaceB { [Fact] public Task Run() => ParallelismProbe.Run("B"); }

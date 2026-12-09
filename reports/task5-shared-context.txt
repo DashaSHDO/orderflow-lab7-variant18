@@ -1,0 +1,2 @@
+Shared DbContext probe (SQLite): without SaveChanges, same context=Shipped; fresh SQLite context=Paid.
+Observed with a separate temporary probe program using the actual OrderFlowDbContext.

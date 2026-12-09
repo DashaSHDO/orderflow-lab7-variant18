@@ -1,0 +1,126 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.13]     OrderFlow.Integration.Tests.SeedRaceA.Run [FAIL]
+  Failed OrderFlow.Integration.Tests.SeedRaceA.Run [986 ms]
+  Error Message:
+   Expected queue to contain 40 item(s) because each isolated class expects only the 40 rows it just arranged, but found 80: OrderFlow.Domain.Order
+    {
+        CancelledAtUtc = <null>,
+        CreatedAtUtc = <2026-12-08 21:37:34.2489991>,
+        Customer = OrderFlow.Domain.Customer
+        {
+            Address = "Svobody Ave 10",
+            City = "Lviv",
+            Country = "Ukraine",
+            Email = "bob@example.com",
+            FullAddress = "Svobody Ave 10, Lviv, Ukraine",
+            Id = 2,
+            Name = "Bob Melnyk",
+            Tier = CustomerTier.Regular {value: 0}
+        },
+        CustomerId = 2,
+        Id = 22,
+        Invoice = <null>,
+        Lines = {empty},
+        Number = "B-0-0-75e6630e286d4d568be2a321dd513d3c",
+        PaidAtUtc = <2026-12-09 21:37:34.2490244>,
+        PlacedAtUtc = <null>,
+        PromoCode = <null>,
+        Shipment = <null>,
+        ShippedAtUtc = <null>,
+        Status = OrderStatus.Paid {value: 2}
+    },
+    OrderFlow.Domain.Order
+    {
+        CancelledAtUtc = <null>,
+        CreatedAtUtc = <2026-12-08 21:37:34.248999>,
+        Customer = OrderFlow.Domain.Customer
+        {
+            Address = "Svobody Ave 10",
+            City = "Lviv",
+            Country = "Ukraine",
+            Email = "bob@example.com",
+            FullAddress = "Svobody Ave 10, Lviv, Ukraine",
+            Id = 2,
+            Name = "Bob Melnyk",
+            Tier = CustomerTier.Regular {value: 0}
+        },
+        CustomerId = 2,
+        Id = 62,
+        Invoice = <null>,
+        Lines = {empty},
+        Number = "A-0-0-8a4dc32a636a4841b2831bdde0634d13",
+        PaidAtUtc = <2026-12-09 21:37:34.2490273>,
+        PlacedAtUtc = <null>,
+        PromoCode = <null>,
+        Shipment = <null>,
+        ShippedAtUtc = <null>,
+        Status = OrderStatus.Paid {value: 2}
+    },
+    OrderFlow.Domain.Order
+    {
+        CancelledAtUtc = <null>,
+        CreatedAtUtc = <2026-12-08 21:37:34.2867902>,
+        Customer = OrderFlow.Domain.Customer
+        {
+            Address = "Svobody Ave 10",
+            City = "Lviv",
+            Country = "Ukraine",
+            Email = "bob@example.com",
+            FullAddress = "Svobody Ave 10, Lviv, Ukraine",
+            Id = 2,
+            Name = "Bob Melnyk",
+            Tier = CustomerTier.Regular {value: 0}
+        },
+        CustomerId = 2,
+        Id = 63,
+        Invoice = <null>,
+        Lines = {empty},
+        Number = "A-0-1-eb4aaac1746e4ac2a821f6a6e38e6ab9",
+        PaidAtUtc = <2026-12-09 21:37:34.2867909>,
+        PlacedAtUtc = <null>,
+        PromoCode = <null>,
+        Shipment = <null>,
+        ShippedAtUtc = <null>,
+        Status = OrderStatus.Paid {value: 2}
+    }OrderFlow.Domain.Order
+    {
+        CancelledAtUtc = <null>,
+        CreatedAtUtc = <2026-12-08 21:37:34.2867933>,
+        Customer = OrderFlow.Domain.Customer
+        {
+            Address = "Svobody Ave 10",
+            City = "Lviv",
+            Country = "Ukraine",
+            Email = "bob@example.com",
+            FullAddress = "Svobody Ave 10, Lviv, Ukraine",
+            Id = 2,
+            Name = "Bob Melnyk",
+            Tier = CustomerTier.Regular {value: 0}
+        },
+        CustomerId = 2,
+        Id = 23,
+        Invoice = <null>,
+        Lines = {empty},
+        Number = "B-0-1-d51bb7587aff49b9bf946e39d47af3ab",
+
+
+(Output has exceeded the maximum of 100 lines. Increase FormattingOptions.MaxLines on AssertionScope or AssertionConfiguration to include more lines.).
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+   at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+   at FluentAssertions.Collections.GenericCollectionAssertions`3.HaveCount(Int32 expected, String because, Object[] becauseArgs)
+   at OrderFlow.Integration.Tests.ParallelismProbe.Run(String prefix) in D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\ParallelismProbe.cs:line 32
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     1, Skipped:     0, Total:     2, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
