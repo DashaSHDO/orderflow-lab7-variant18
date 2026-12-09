@@ -1,0 +1,46 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Quote.SuiteB -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteB\bin\Release\net10.0\OrderFlow.Quote.SuiteB.dll
+  OrderFlow.Domain.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll
+  OrderFlow.Quote.SuiteA -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteA\bin\Release\net10.0\OrderFlow.Quote.SuiteA.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteB\bin\Release\net10.0\OrderFlow.Quote.SuiteB.dll (.NETCoreApp,Version=v10.0)
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteA\bin\Release\net10.0\OrderFlow.Quote.SuiteA.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+  OrderFlow.Application.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    12, Skipped:     0, Total:    12, Duration: 194 ms - OrderFlow.Quote.SuiteB.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 123 ms - OrderFlow.Quote.SuiteA.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:   131, Skipped:     0, Total:   131, Duration: 148 ms - OrderFlow.Domain.Tests.dll (net10.0)
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+  OrderFlow.Api -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Api\bin\Release\net10.0\OrderFlow.Api.dll
+
+Passed!  - Failed:     0, Passed:    16, Skipped:     0, Total:    16, Duration: 134 ms - OrderFlow.Application.Tests.dll (net10.0)
+  OrderFlow.Quote.SuiteC -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteC\bin\Release\net10.0\OrderFlow.Quote.SuiteC.dll
+  OrderFlow.Smoke -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Smoke\bin\Release\net10.0\OrderFlow.Smoke.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Smoke\bin\Release\net10.0\OrderFlow.Smoke.dll (.NETCoreApp,Version=v10.0)
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteC\bin\Release\net10.0\OrderFlow.Quote.SuiteC.dll (.NETCoreApp,Version=v10.0)
+  OrderFlow.Dispatch.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Dispatch.Tests\bin\Release\net10.0\OrderFlow.Dispatch.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Dispatch.Tests\bin\Release\net10.0\OrderFlow.Dispatch.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    22, Skipped:     0, Total:    22, Duration: 290 ms - OrderFlow.Dispatch.Tests.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 2 s - OrderFlow.Quote.SuiteC.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 2 s - OrderFlow.Smoke.dll (net10.0)
