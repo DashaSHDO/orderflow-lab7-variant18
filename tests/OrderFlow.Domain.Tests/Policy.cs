@@ -6,7 +6,7 @@ namespace OrderFlow.Domain.Tests;
 public static class Policy
 {
     public static int Number =>
-        int.TryParse(Environment.GetEnvironmentVariable("ORDERFLOW_VARIANT"), out var n) && n is >= 1 and <= 30 ? n : 1;
+        int.TryParse(Environment.GetEnvironmentVariable("ORDERFLOW_VARIANT"), out var n) && n is >= 1 and <= 30 ? n : 18;
 
     public static QuoteRules Rules => RulesFor(Number);
 

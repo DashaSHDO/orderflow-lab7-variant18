@@ -38,7 +38,7 @@ public sealed class DispatchPolicyTests
 
     [Theory]
     [InlineData("standard", false, 2)] [InlineData("express", false, 1)]
-    [InlineData("standard", true, 4)] [InlineData("express", true, 3)]
+    [InlineData("standard", true, 5)] [InlineData("express", true, 4)]
     public void D5_transit_adds_international_days(string service, bool intl, int expected) =>
         Dispatching.TransitDays(service, intl, Policy.Rules).Should().Be(expected);
 
@@ -49,7 +49,7 @@ public sealed class DispatchPolicyTests
         Dispatching.Plan(Order(21), now, Policy.Rules).Should().Be(new DispatchPlan(2, "standard", new(2026, 12, 7), new(2026, 12, 9)));
         Dispatching.Plan(Order(tier: CustomerTier.VIP), new DateTime(2026, 12, 7, Policy.Rules.CutOffHour, 0, 0, DateTimeKind.Utc), Policy.Rules)
             .Should().Be(new DispatchPlan(1, "express", new(2026, 12, 8), new(2026, 12, 9)));
-        Dispatching.Plan(Order(country: "Poland"), now, Policy.Rules).Should().Be(new DispatchPlan(1, "standard", new(2026, 12, 7), new(2026, 12, 11)));
+        Dispatching.Plan(Order(country: "Poland"), now, Policy.Rules).Should().Be(new DispatchPlan(1, "standard", new(2026, 12, 7), new(2026, 12, 14)));
     }
 
     [Theory]

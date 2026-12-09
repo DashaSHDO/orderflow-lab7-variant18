@@ -14,7 +14,7 @@ public sealed class DispatchServiceTests
         var store = Demo.Store();
         var carrier = new CarrierSpy();
         var email = new SpyEmailSender();
-        var service = new DispatchService(store, carrier, email, new FixedClock(Now), VariantOptions.DispatchRulesFor(2));
+        var service = new DispatchService(store, carrier, email, new FixedClock(Now), VariantOptions.DispatchRulesFor(18));
         return (store, carrier, email, service);
     }
 

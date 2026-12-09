@@ -1,0 +1,67 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Quote.SuiteA -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteA\bin\Release\net10.0\OrderFlow.Quote.SuiteA.dll
+  OrderFlow.Quote.SuiteB -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteB\bin\Release\net10.0\OrderFlow.Quote.SuiteB.dll
+  OrderFlow.Domain.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteA\bin\Release\net10.0\OrderFlow.Quote.SuiteA.dll (.NETCoreApp,Version=v10.0)
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteB\bin\Release\net10.0\OrderFlow.Quote.SuiteB.dll (.NETCoreApp,Version=v10.0)
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll (.NETCoreApp,Version=v10.0)
+  OrderFlow.Infrastructure -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Infrastructure\bin\Release\net10.0\OrderFlow.Infrastructure.dll
+  OrderFlow.Application.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+  OrderFlow.Integration.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Integration.Tests\bin\Release\net10.0\OrderFlow.Integration.Tests.dll (.NETCoreApp,Version=v10.0)
+  OrderFlow.Api -> D:\Тестування\лаб7\DariaShkilniukV18\src\OrderFlow.Api\bin\Release\net10.0\OrderFlow.Api.dll
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.44]     OrderFlow.Quote.SuiteA.SuiteA_StructuralTests.A_quote_prints_its_seven_amounts_in_order [FAIL]
+
+Passed!  - Failed:     0, Passed:    12, Skipped:     0, Total:    12, Duration: 109 ms - OrderFlow.Quote.SuiteB.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:   131, Skipped:     0, Total:   131, Duration: 151 ms - OrderFlow.Domain.Tests.dll (net10.0)
+  Failed OrderFlow.Quote.SuiteA.SuiteA_StructuralTests.A_quote_prints_its_seven_amounts_in_order [112 ms]
+  Error Message:
+   Expected quote.ToString() to be the same string, but they differ at index 23:
+                   ↓ (actual)
+  "…Subtotal = 1200,00,…"
+  "…Subtotal = 1200.00,…"
+                   ↑ (expected).
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Primitives.StringEqualityStrategy.ValidateAgainstMismatch(IAssertionScope assertion, String subject, String expected)
+   at FluentAssertions.Primitives.StringValidator.Validate(String subject, String expected)
+   at FluentAssertions.Primitives.StringAssertions`1.Be(String expected, String because, Object[] becauseArgs)
+   at OrderFlow.Quote.SuiteA.SuiteA_StructuralTests.A_quote_prints_its_seven_amounts_in_order() in D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteA\SuiteA.cs:line 72
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     1, Passed:     5, Skipped:     0, Total:     6, Duration: 162 ms - OrderFlow.Quote.SuiteA.dll (net10.0)
+  OrderFlow.Quote.SuiteC -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteC\bin\Release\net10.0\OrderFlow.Quote.SuiteC.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Quote.SuiteC\bin\Release\net10.0\OrderFlow.Quote.SuiteC.dll (.NETCoreApp,Version=v10.0)
+
+Passed!  - Failed:     0, Passed:    16, Skipped:     0, Total:    16, Duration: 147 ms - OrderFlow.Application.Tests.dll (net10.0)
+  OrderFlow.Smoke -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Smoke\bin\Release\net10.0\OrderFlow.Smoke.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Smoke\bin\Release\net10.0\OrderFlow.Smoke.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+  OrderFlow.Dispatch.Tests -> D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Dispatch.Tests\bin\Release\net10.0\OrderFlow.Dispatch.Tests.dll
+Test run for D:\Тестування\лаб7\DariaShkilniukV18\tests\OrderFlow.Dispatch.Tests\bin\Release\net10.0\OrderFlow.Dispatch.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    22, Skipped:     0, Total:    22, Duration: 94 ms - OrderFlow.Dispatch.Tests.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 1 s - OrderFlow.Integration.Tests.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 1 s - OrderFlow.Quote.SuiteC.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 1 s - OrderFlow.Smoke.dll (net10.0)

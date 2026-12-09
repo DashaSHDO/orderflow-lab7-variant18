@@ -18,7 +18,7 @@ public sealed class IntegrationTests
     private readonly CarrierSpy carrier = new();
     private readonly EmailSpy email = new();
     private readonly FixedClock clock = new(new DateTime(2026, 12, 7, 12, 0, 0, DateTimeKind.Utc));
-    private static readonly VariantOptions Variant = new() { Number = 2 };
+    private static readonly VariantOptions Variant = new() { Number = 18, Enabled = new HashSet<string>() };
     private static readonly PricingRules Pricing = new() { ThresholdInclusive = Variant.DiscountThresholdInclusive };
     private static readonly DispatchRules Rules = Variant.DispatchRules;
 
